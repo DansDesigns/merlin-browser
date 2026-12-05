@@ -1,17 +1,11 @@
 # Merlin Browser
 ![version](https://img.shields.io/badge/version-1.8.44-6f8ff0)
 
-### ![warning](https://github.com/DansDesigns/AlternixOS/blob/main/warning.png) V1.6 Requires a reinstall as there has been a fundamental change to the folder structure. ![warning](https://github.com/DansDesigns/AlternixOS/blob/main/warning.png)
 
 A Rust-free desktop web browser built with Python and C++, on Qt with Chromium as a fallback ONLY.
 
 
 ![Merlin](https://github.com/DansDesigns/merlin-browser/blob/main/Screenshot.png?raw=true)
-
-
-Merlin is a browser shell: the interface, tab handling, content blocking, media
-handling and privacy policy are its own, while page rendering is done by
-Chromium through Qt WebEngine.
 
 
 ## Features
